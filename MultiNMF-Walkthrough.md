@@ -70,4 +70,5 @@ python3 run_MultiNMF.py --view_files expression.txt --view_types expr --cell_coo
 ***│   │   ├── features***<br>
 │   │   │   ├──*barcode.npy<br>
 **│   ├── Visualized_Components**<br>
-│   │   ├── Round * Visualizations <br>
+│   │   ├── Round {x} <br>
+│   │   │   ├──MultiNMF_Components-Round{x}.png<br>
